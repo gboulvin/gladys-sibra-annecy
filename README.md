@@ -1,8 +1,8 @@
 # Sibra Annecy
 
-Réseau d'Annecy
+Next scheduled bus departures of the Sibra network (Annecy), from its open GTFS timetable.
 
-_Intégration Sibra Annecy pour Gladys Assistant._
+_Prochains passages de bus du réseau Sibra (Annecy), depuis son horaire GTFS ouvert._
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 
