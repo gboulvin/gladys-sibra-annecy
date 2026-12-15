@@ -12,6 +12,12 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Sibra Annecy integration, created from the Gladys JavaScript template.
+- First version of the Sibra Annecy integration: scheduled bus departures of an Annecy stop, read from the open Sibra GTFS timetable (France only, cloud, no real-time data).
+- A stop device (minutes before the next bus, text of the next departures), the `departure_soon` scene trigger, the `get_next_departure` and `refresh_timetable` scene actions, the `next_departures` dashboard widget, and a "check the stop" button.
+- Texts in English, French, German and Spanish; cover image.
+
+### Removed
+
+- The template demo code (weather station, plug, light, camera, motion sensor, Open-Meteo driver).
 
 [Unreleased]: https://github.com/gboulvin/gladys-sibra-annecy/commits/main
