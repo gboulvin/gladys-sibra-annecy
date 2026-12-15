@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Added
 
 - First version of the Sibra Annecy integration: scheduled bus departures of an Annecy stop, read from the open Sibra GTFS timetable (France only, cloud, no real-time data).
@@ -20,4 +22,5 @@ the notes of the version's GitHub Release.
 
 - The template demo code (weather station, plug, light, camera, motion sensor, Open-Meteo driver).
 
-[Unreleased]: https://github.com/gboulvin/gladys-sibra-annecy/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-sibra-annecy/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-sibra-annecy/releases/tag/v1.1.0
