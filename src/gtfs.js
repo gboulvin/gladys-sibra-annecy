@@ -232,20 +232,22 @@ export async function fetchTimetable(config, url = GTFS_URL) {
 
 // Wall clock in the network's timezone, as a pseudo-UTC timestamp: both the
 // departures and "now" go through it, so differences are real minutes.
+// Intl formatters hold native memory the GC does not see: build it once and
+// reuse it rather than creating one at every call.
+const WALL_CLOCK_FORMAT = new Intl.DateTimeFormat('en-GB', {
+  timeZone: TIMEZONE,
+  hourCycle: 'h23',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  second: '2-digit',
+});
+
 function wallClock(date) {
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-GB', {
-      timeZone: TIMEZONE,
-      hourCycle: 'h23',
-      year: 'numeric',
-      month: '2-digit',
-      day: '2-digit',
-      hour: '2-digit',
-      minute: '2-digit',
-      second: '2-digit',
-    })
-      .formatToParts(date)
-      .map((part) => [part.type, part.value]),
+    WALL_CLOCK_FORMAT.formatToParts(date).map((part) => [part.type, part.value]),
   );
   return Date.UTC(
     Number(parts.year),
